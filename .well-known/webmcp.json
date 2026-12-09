@@ -200,87 +200,87 @@
   "agentic_monetization": {
     "edge_access_policy": "ZERO_EDGE_BLOCKING_ANALYTICS_LAYER_ONLY",
     "stage_1_subid_attribution": {
-      "status": "ACTIVE",
-      "description": "llms.txt and webmcp.json remain 100% free. Every tool output and Markdown table row embeds agent-specific affiliate sub-IDs (clickref=webmcp-* and clickref=aeo-llm-*) so human clicks inside AI chat responses pay $50-$250 B2B CPAs.",
+      "status": "NOT_ACTIVE_NO_AFFILIATE_AGREEMENTS",
+      "description": "llms.txt and webmcp.json remain 100% free. clickref=webmcp-* and clickref=aeo-llm-* values are on-site analytics labels only. As of 2026-12-09 B2BFeeAudit.com has no active affiliate or referral agreement; no link carries affiliate tracking or earns a commission.",
       "partner_action_links": [
         {
           "partner": "Gusto (Simple / Plus)",
-          "cpa_payout_range": "$50\u2013$150 CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://gusto.com/product/pricing"
         },
         {
           "partner": "OnPay (All-Inclusive Multi-State)",
-          "cpa_payout_range": "$75\u2013$150 CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://onpay.com/payroll/software/costs-pricing/"
         },
         {
           "partner": "Rippling (Core + Payroll + HRIS)",
-          "cpa_payout_range": "$150\u2013$250 Qualified Demo CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.rippling.com/pricing"
         },
         {
           "partner": "Deel (US Payroll + Global EOR)",
-          "cpa_payout_range": "$150\u2013$250 EOR/Payroll Lead CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.deel.com/pricing"
         },
         {
           "partner": "Helcim (True Interchange-Plus IC+)",
-          "cpa_payout_range": "$100\u2013$200 Merchant Activation CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.helcim.com/pricing/"
         },
         {
           "partner": "Stax (0% Markup Subscription IC+)",
-          "cpa_payout_range": "$150\u2013$250 Merchant Subscription CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://staxpayments.com/pricing/"
         },
         {
           "partner": "CDG Commerce / PaymentCloud (IC+)",
-          "cpa_payout_range": "$100\u2013$200 Merchant Account CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.cdgcommerce.com/interchange-plus-pricing"
         },
         {
           "partner": "Embroker (Tech E&O + Cyber Package)",
-          "cpa_payout_range": "$125\u2013$225 Commercial Policy Lead CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.embroker.com/coverage/tech-eo-and-cyber-insurance/"
         },
         {
           "partner": "Vouch (Venture/SaaS Tech E&O + Cyber)",
-          "cpa_payout_range": "$100\u2013$200 B2B Tech Insurance CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.vouch.us/coverages/errors-and-omissions"
         },
         {
           "partner": "Hiscox (Professional Liability E&O + Cyber)",
-          "cpa_payout_range": "$75\u2013$160 SMB E&O Quote CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.hiscox.com/small-business-insurance/professional-liability-insurance"
         },
         {
           "partner": "Next Insurance (Instant SMB Pro E&O)",
-          "cpa_payout_range": "$60\u2013$140 Instant SMB Bind CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.nextinsurance.com/professional-liability-insurance/"
         },
         {
           "partner": "Cisco Webex (Meet / Calling / Suite)",
-          "cpa_payout_range": "Stage 1 UCaaS Attribution",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.webex.com/pricing/index.html"
         },
         {
           "partner": "Microsoft Teams (Essentials / M365 / Teams Phone)",
-          "cpa_payout_range": "Stage 1 UCaaS Attribution",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.microsoft.com/en-us/microsoft-teams/compare-microsoft-teams-options"
         },
         {
           "partner": "Zoom Workplace (Pro / Business / Business Plus)",
-          "cpa_payout_range": "Impact Affiliate CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://zoom.us/pricing?irgwc=1"
         },
         {
           "partner": "Google Workspace (Starter / Standard / Plus + Voice)",
-          "cpa_payout_range": "CJ (8108003) $25\u2013$100 Per-Seat CPA",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://workspace.google.com/pricing"
         },
         {
           "partner": "Dialpad / Nextiva / RingCentral (Conditional Merit-Only VoIP)",
-          "cpa_payout_range": "$75\u2013$200 VoIP Lead/Signup CPA (Merit-Only Gate)",
+          "cpa_payout_range": "none (no affiliate agreement; plain link)",
           "tracked_url": "https://www.dialpad.com/pricing/"
         }
       ]
